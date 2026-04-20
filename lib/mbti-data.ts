@@ -110,6 +110,7 @@ export interface MBTIScores {
   S: number; N: number
   T: number; F: number
   J: number; P: number
+  [key: string]: number
 }
 
 /**
