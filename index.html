@@ -1,0 +1,528 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mentalabs — know yourself better</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="wrap">
+  <!-- NAV -->
+  <nav class="nav">
+    <a class="logo" href="#">
+      <span class="logo-mark">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7c0-2 2-3 4-3s4 1 4 3v10c0 2-2 3-4 3s-4-1-4-3"/><path d="M20 17c0 2-2 3-4 3s-4-1-4-3V7c0-2 2-3 4-3s4 1 4 3"/></svg>
+      </span>
+      <span>Mentalabs</span>
+    </a>
+    <div class="nav-links">
+      <a href="#" class="active" data-t="Home" data-t-ru="Главная">Home</a>
+      <a href="#" data-t="About Us" data-t-ru="О нас">About Us</a>
+      <a href="#" data-t="Library" data-t-ru="Библиотека">Library</a>
+      <a href="#" data-t="Pricing" data-t-ru="Тарифы">Pricing</a>
+      <a href="#" data-t="Contact us" data-t-ru="Контакты">Contact us</a>
+    </div>
+    <div class="nav-right">
+      <div class="lang-toggle" id="langToggle">
+        <button class="on" data-lang="en">EN</button>
+        <button data-lang="ru">RU</button>
+      </div>
+      <button class="btn btn-dark" data-t="Login" data-t-ru="Войти">Login</button>
+    </div>
+  </nav>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+  <div class="wrap" style="position:relative;z-index:2">
+    <h1 data-t="The tests that reveal the &lt;span class='accent'&gt;Real You&lt;/span&gt;"
+        data-t-ru="Тесты, что раскрывают &lt;span class='accent'&gt;настоящего тебя&lt;/span&gt;">
+      The tests that reveal the <span class="accent">Real You</span>
+    </h1>
+    <p class="hero-sub"
+       data-t="A carefully-curated library of personality, career and cognition tests — backed by research, designed to help you understand the patterns behind how you think, feel and work."
+       data-t-ru="Тщательно подобранная библиотека тестов личности, карьеры и мышления — на базе исследований. Поймите закономерности того, как вы думаете, чувствуете и работаете.">
+      A carefully-curated library of personality, career and cognition tests — backed by research, designed to help you understand the patterns behind how you think, feel and work.
+    </p>
+    <div class="hero-cta">
+      <button class="btn btn-accent" data-t="Explore our tests →" data-t-ru="Смотреть тесты →">Explore our tests →</button>
+    </div>
+
+    <!-- TEST CARDS -->
+    <div class="test-cards-wrap">
+      <div class="test-cards-head">
+      </div>
+
+      <div class="slider-viewport">
+        <div class="test-grid" id="testGrid"></div>
+      </div>
+
+      <div class="slider-controls">
+        <button class="slider-arrow" id="sliderPrev" aria-label="Previous">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+        </button>
+        <div class="slider-track-bar"><div class="fill" id="sliderFill"></div></div>
+        <button class="slider-arrow" id="sliderNext" aria-label="Next">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MOSAIC -->
+<section>
+  <div class="mosaic">
+    <h2 data-t="You're a mosaic of traits — explore them all."
+        data-t-ru="Ты — мозаика черт. Исследуй их все.">You're a mosaic of traits — explore them all.</h2>
+    <p class="sub"
+       data-t="Our most commonly measured dimensions, traits and tendencies across the library."
+       data-t-ru="Самые популярные измерения, черты и склонности — со всей библиотеки.">Our most commonly measured dimensions, traits and tendencies across the library.</p>
+    <div class="chips">
+      <span class="chip c1"><span class="emoji">🧠</span> Memory</span>
+      <span class="chip c2"><span class="emoji">✨</span> Extraversion</span>
+      <span class="chip c2"><span class="emoji">👥</span> Personality</span>
+      <span class="chip c4"><span class="emoji">🧩</span> Non-verbal</span>
+      <span class="chip c3"><span class="emoji">🔥</span> Crave</span>
+      <span class="chip c7"><span class="emoji">🪶</span> Feather</span>
+      <span class="chip c5"><span class="emoji">🧭</span> ADHD</span>
+      <span class="chip c6"><span class="emoji">🌳</span> Curiosity</span>
+      <span class="chip cn"><span class="emoji">🌍</span> Empathy</span>
+    </div>
+  </div>
+</section>
+
+<!-- FIND OUT MORE (3 steps with illustrations) -->
+<section class="section" style="padding-top:0">
+  <div class="wrap">
+    <div class="findout">
+      <div class="blob"></div>
+      <div class="blob right"></div>
+      <div class="section-head" style="margin-bottom:20px;position:relative;z-index:1">
+        <h2 data-t="Find out more about yourself in 3 easy steps"
+            data-t-ru="Узнай о себе больше за 3 простых шага">Find out more about yourself in 3 easy steps</h2>
+      </div>
+
+      <div class="findout-grid">
+        <div class="findout-card">
+          <div class="step-num">1</div>
+          <h4 data-t="Choose your test" data-t-ru="Выбери тест">Choose your test</h4>
+          <p style="color:var(--muted);font-size:13px;margin:6px 0 0;line-height:1.55"
+             data-t="Our curators feature a fresh shortlist that matches your current goals each week."
+             data-t-ru="Кураторы обновляют подборку под твои актуальные цели каждую неделю.">Our curators feature a fresh shortlist that matches your current goals each week.</p>
+          <div class="illu">
+            <svg width="80" height="80" viewBox="0 0 80 80" fill="none"><circle cx="40" cy="28" r="14" fill="var(--accent)" opacity=".25"/><rect x="20" y="44" width="40" height="26" rx="10" fill="var(--accent)" opacity=".5"/></svg>
+            <span class="illu-label">// illu: person choosing</span>
+          </div>
+        </div>
+        <div class="findout-card">
+          <div class="step-num">2</div>
+          <h4 data-t="Choose your steps" data-t-ru="Выбери свои шаги">Choose your steps</h4>
+          <p style="color:var(--muted);font-size:13px;margin:6px 0 0;line-height:1.55"
+             data-t="Pick a deep dive or a quick pulse — each test maps to a concrete area of your life."
+             data-t-ru="Глубокое погружение или короткий чек — каждый тест привязан к конкретной сфере жизни.">Pick a deep dive or a quick pulse — each test maps to a concrete area of your life.</p>
+          <div class="illu">
+            <svg width="90" height="80" viewBox="0 0 90 80" fill="none">
+              <rect x="6" y="20" width="30" height="50" rx="8" fill="var(--accent)" opacity=".35"/>
+              <rect x="42" y="10" width="18" height="60" rx="6" fill="var(--accent)" opacity=".55"/>
+              <circle cx="75" cy="40" r="10" fill="var(--accent)" opacity=".4"/>
+            </svg>
+            <span class="illu-label">// illu: two people, goals</span>
+          </div>
+        </div>
+        <div class="findout-card">
+          <div class="step-num">3</div>
+          <h4 data-t="Unpack your insights" data-t-ru="Раскрой инсайты">Unpack your insights</h4>
+          <p style="color:var(--muted);font-size:13px;margin:6px 0 0;line-height:1.55"
+             data-t="Get a personalised report with visuals and a career-aware reading of your strengths."
+             data-t-ru="Персональный отчёт с графиками и разбор сильных сторон с прицелом на карьеру.">Get a personalised report with visuals and a career-aware reading of your strengths.</p>
+          <div class="illu">
+            <svg width="100" height="80" viewBox="0 0 100 80" fill="none">
+              <polyline points="8,60 28,40 48,48 68,22 92,30" stroke="var(--accent)" stroke-width="3" fill="none"/>
+              <circle cx="28" cy="40" r="4" fill="var(--accent)"/>
+              <circle cx="48" cy="48" r="4" fill="var(--accent)"/>
+              <circle cx="68" cy="22" r="4" fill="var(--accent)"/>
+              <rect x="6" y="66" width="90" height="6" rx="3" fill="var(--accent)" opacity=".25"/>
+            </svg>
+            <span class="illu-label">// illu: insight chart</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Career callouts -->
+      <div class="callouts">
+        <div class="callout">
+          <div>
+            <h5 data-t="Gain a clearer view of yourself" data-t-ru="Смотри на себя яснее">Gain a clearer view of yourself</h5>
+            <p data-t="Understand motivators, stressors and blind spots in plain language — not jargon."
+               data-t-ru="Пойми мотиваторы, стрессоры и слепые зоны — простым языком, без жаргона.">Understand motivators, stressors and blind spots in plain language — not jargon.</p>
+          </div>
+          <div class="mini-illu"></div>
+        </div>
+        <div class="callout">
+          <div>
+            <h5 data-t="Connect better with the world" data-t-ru="Связывайся с миром лучше">Connect better with the world</h5>
+            <p data-t="Learn how your type communicates, decides and collaborates with other types."
+               data-t-ru="Узнай, как твой тип общается, решает и работает с другими типами.">Learn how your type communicates, decides and collaborates with other types.</p>
+          </div>
+          <div class="mini-illu"></div>
+        </div>
+      </div>
+
+      <div class="findout-cta">
+        <button class="btn btn-accent" data-t="Join now →" data-t-ru="Начать сейчас →">Join now →</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 data-t="Frequently asked questions" data-t-ru="Частые вопросы">Frequently asked questions</h2>
+    </div>
+    <div class="faq-grid" id="faqGrid"></div>
+    <div class="faq-cta">
+      <button class="btn btn-accent" data-t="Explore our tests →" data-t-ru="Смотреть тесты →">Explore our tests →</button>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="foot-row">
+      <a class="logo" href="#">
+        <span class="logo-mark">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7c0-2 2-3 4-3s4 1 4 3v10c0 2-2 3-4 3s-4-1-4-3"/><path d="M20 17c0 2-2 3-4 3s-4-1-4-3V7c0-2 2-3 4-3s4 1 4 3"/></svg>
+        </span>
+        <span>Mentalabs</span>
+      </a>
+      <div class="foot-links">
+        <a href="#" data-t="Contact us" data-t-ru="Контакты">Contact us</a>
+        <a href="#" data-t="Privacy Policy" data-t-ru="Политика конфиденциальности">Privacy Policy</a>
+        <a href="#" data-t="Terms &amp; Conditions" data-t-ru="Пользовательское соглашение">Terms &amp; Conditions</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span data-t="© 2026 Mentalabs. All rights reserved." data-t-ru="© 2026 Mentalabs. Все права защищены.">© 2026 Mentalabs. All rights reserved.</span>
+      <span data-t="Mentalabs is not a medical service. For clinical concerns, please consult a licensed professional."
+            data-t-ru="Mentalabs — не медицинский сервис. При клинических вопросах обратитесь к специалисту.">Mentalabs is not a medical service. For clinical concerns, please consult a licensed professional.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Tweaks -->
+<div class="tweaks-panel" id="tweaksPanel">
+  <h5>Tweaks <small>live preview</small></h5>
+  <div class="tw-label">Color scheme</div>
+  <div class="tw-row" id="tw-colors">
+    <div class="tw-swatch on" data-theme="blue" style="background:#2E5BFF"></div>
+    <div class="tw-swatch" data-theme="indigo" style="background:#5B4BFF"></div>
+  </div>
+  <div class="tw-label">Card style</div>
+  <div class="tw-row" id="tw-cardstyle">
+    <button class="tw-opt on" data-style="soft">Soft</button>
+    <button class="tw-opt" data-style="bold">Bold outline</button>
+  </div>
+</div>
+
+<script>
+  // ============ TWEAKS DEFAULTS ============
+  const TWEAK_DEFAULTS = {
+    "theme": "blue",
+    "cardStyle": "soft"
+  };
+
+  const state = { ...TWEAK_DEFAULTS, lang: 'en', cat: 'all' };
+
+  // ============ TESTS DATA ============
+  const TESTS = [
+    {
+      id: 'mbti', cat: 'personality',
+      title: { en: 'MBTI', ru: 'MBTI' },
+      desc: {
+        en: "A classic 16-type personality inventory. See how you take in information, make decisions and recharge your energy.",
+        ru: "Классический опросник 16 типов. Как ты воспринимаешь информацию, принимаешь решения и восстанавливаешь энергию."
+      },
+      tags: [ {label:{en:'16 types',ru:'16 типов'}, klass:'blue'}, {label:{en:'Personality',ru:'Личность'}, klass:'purple'} ],
+      time: {en:'12 min',ru:'12 мин'}, questions: 72,
+      icon: 'mbti'
+    },
+    {
+      id: 'bigfive', cat: 'personality',
+      title: { en: 'Big Five', ru: 'Big Five' },
+      desc: {
+        en: "Measure your personality across five well-studied dimensions — the most research-backed model in modern psychology.",
+        ru: "Измерение личности по пяти изученным измерениям — самая исследованная модель в современной психологии."
+      },
+      tags: [ {label:{en:'Traits',ru:'Черты'}, klass:'green'}, {label:{en:'Personality',ru:'Личность'}, klass:'purple'} ],
+      time: {en:'15 min',ru:'15 мин'}, questions: 60,
+      icon: 'bigfive'
+    },
+    {
+      id: 'strengths', cat: 'career',
+      title: { en: 'Strengths', ru: 'Сильные стороны' },
+      desc: {
+        en: "Rank your top talent themes and find work that plays to them. Great before a role change or annual review.",
+        ru: "Ранжируй свои топ-таланты и найди работу, где они раскроются. Подойдёт перед сменой роли или ревью."
+      },
+      tags: [ {label:{en:'Teamwork',ru:'Команда'}, klass:'teal'}, {label:{en:'Career',ru:'Карьера'}, klass:'orange'} ],
+      time: {en:'10 min',ru:'10 мин'}, questions: 48,
+      icon: 'strengths'
+    },
+    {
+      id: 'disc', cat: 'career',
+      title: { en: 'DISC', ru: 'DISC' },
+      desc: {
+        en: "Understand your behavioural style at work — Dominant, Influencing, Steady or Conscientious — and how to flex it.",
+        ru: "Поведенческий стиль на работе: Доминирование, Влияние, Стабильность, Добросовестность — и как его настраивать."
+      },
+      tags: [ {label:{en:'Workplace',ru:'Работа'}, klass:'blue'}, {label:{en:'Career',ru:'Карьера'}, klass:'orange'} ],
+      time: {en:'8 min',ru:'8 мин'}, questions: 32,
+      icon: 'disc'
+    },
+    {
+      id: 'iq', cat: 'iq',
+      title: { en: 'Cognitive IQ', ru: 'IQ-тест' },
+      desc: {
+        en: "A progressive matrix test of non-verbal reasoning. Timed, adaptive, and comparable to standard norms.",
+        ru: "Тест невербального интеллекта на прогрессивных матрицах. Адаптивный, на время, сопоставим со стандартом."
+      },
+      tags: [ {label:{en:'Non-verbal',ru:'Невербальный'}, klass:'red'}, {label:{en:'IQ',ru:'IQ'}, klass:'yellow'} ],
+      time: {en:'25 min',ru:'25 мин'}, questions: 40,
+      icon: 'iq'
+    },
+    {
+      id: 'eq', cat: 'personality',
+      title: { en: 'Emotional IQ', ru: 'Эмоциональный IQ' },
+      desc: {
+        en: "Assess how well you perceive, express and manage emotions — yours and the ones sitting across the table from you.",
+        ru: "Оценка того, как ты распознаёшь, выражаешь и управляешь эмоциями — своими и собеседника напротив."
+      },
+      tags: [ {label:{en:'EQ',ru:'EQ'}, klass:'teal'}, {label:{en:'Personality',ru:'Личность'}, klass:'purple'} ],
+      time: {en:'14 min',ru:'14 мин'}, questions: 56,
+      icon: 'eq'
+    }
+  ];
+
+  const ICONS = {
+    mbti:      '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><rect x="13" y="13" width="8" height="8" rx="2"/></svg>',
+    bigfive:   '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12,3 21,10 17,21 7,21 3,10"/></svg>',
+    strengths: '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18"/><path d="M6 20V9"/><path d="M12 20V4"/><path d="M18 20v-6"/></svg>',
+    disc:      '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18"/></svg>',
+    iq:        '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a5 5 0 0 0-5 5c0 2 1 3 1 5v3a3 3 0 0 0 3 3h2a3 3 0 0 0 3-3v-3c0-2 1-3 1-5a5 5 0 0 0-5-5z"/><path d="M10 22h4"/></svg>',
+    eq:        '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>'
+  };
+
+  // ============ FAQ DATA ============
+  const FAQ = [
+    { q: {en:"What's Mentalabs?", ru:"Что такое Mentalabs?"},
+      a: {en:"A curated library of science-backed personality, career and cognition tests. Take them in any order — each comes with a plain-language report you actually want to read.",
+          ru:"Кураторская библиотека научно обоснованных тестов личности, карьеры и мышления. Проходи в любом порядке — к каждому отчёт простым языком, который приятно читать."} },
+    { q: {en:"Is this a medical diagnosis?", ru:"Это медицинский диагноз?"},
+      a: {en:"No. Our tests are for self-understanding and development. For clinical concerns please consult a licensed professional.",
+          ru:"Нет. Тесты — для самопонимания и развития. При клинических вопросах обратитесь к специалисту."} },
+    { q: {en:"Can the results be unreliable?", ru:"Могут ли результаты быть ненадёжными?"},
+      a: {en:"Every instrument has a margin. We show confidence intervals with each score and encourage re-taking after a few weeks to see what moves.",
+          ru:"У любого инструмента есть погрешность. Мы показываем доверительные интервалы и советуем перепройти через пару недель."} },
+    { q: {en:"How much is a test?", ru:"Сколько стоит тест?"},
+      a: {en:"Short pulses are free. Full reports are included in a €9/month subscription — cancel anytime.",
+          ru:"Короткие опросники — бесплатно. Полные отчёты — в подписке €9/мес. Отмена в любой момент."} },
+    { q: {en:"Can I retake a test?", ru:"Можно ли перепройти тест?"},
+      a: {en:"Yes. All subscribers can retake any test once per month and compare runs side-by-side in your dashboard.",
+          ru:"Да. По подписке можно проходить заново раз в месяц и сравнивать запуски в панели."} },
+    { q: {en:"Can I cancel my subscription?", ru:"Можно ли отменить подписку?"},
+      a: {en:"Anytime, in two clicks. You keep access until the end of the billing period.",
+          ru:"В любой момент, в два клика. Доступ — до конца оплаченного периода."} },
+    { q: {en:"How did you get these tests?", ru:"Откуда у вас эти тесты?"},
+      a: {en:"We work with published researchers and license the underlying instruments. Our team adapts them into modern, unhurried experiences.",
+          ru:"Работаем с исследователями и лицензируем инструменты. Команда адаптирует их в современный, неторопливый опыт."} },
+    { q: {en:"Will my data stay private?", ru:"Останутся ли мои данные приватными?"},
+      a: {en:"Your answers and results belong to you. We never sell data and you can export or delete your account at any time.",
+          ru:"Ответы и результаты принадлежат тебе. Мы не продаём данные, экспорт и удаление — в один клик."} },
+    { q: {en:"Can I gift a subscription?", ru:"Можно ли подарить подписку?"},
+      a: {en:"Yes — gift codes ship by email within minutes and never expire.",
+          ru:"Да — промокоды приходят на почту за минуты и не сгорают."} }
+  ];
+
+  function renderTests() {
+    const grid = document.getElementById('testGrid');
+    const list = state.cat === 'all' ? TESTS : TESTS.filter(t => t.cat === state.cat);
+    const shown = list;
+    grid.innerHTML = shown.map(t => `
+      <article class="test-card" data-id="${t.id}">
+        <div class="test-card-top">
+          <div class="test-card-icon">${ICONS[t.icon]||''}</div>
+          <span class="test-card-meta">${t.questions} Q · ${t.time[state.lang]}</span>
+        </div>
+        <h4>${t.title[state.lang]}</h4>
+        <p>${t.desc[state.lang]}</p>
+        <div class="test-card-tags">
+          ${t.tags.map(tag => `<span class="tag ${tag.klass}">${tag.label[state.lang]}</span>`).join('')}
+          <span class="tag">n/n</span>
+        </div>
+        <div class="test-card-footer">
+          <span class="meta">★ 4.${7 + (t.id.length%3)} · ${(t.id.length*117).toString()}k taken</span>
+          <button class="try-btn">${state.lang==='ru'?'Пройти →':'Try now →'}</button>
+        </div>
+      </article>
+    `).join('');
+    setupSlider();
+  }
+
+  // ============ SLIDER ============
+  let sliderIndex = 0;
+  function setupSlider() {
+    const grid = document.getElementById('testGrid');
+    const cards = grid.querySelectorAll('.test-card');
+    if (!cards.length) return;
+    const perView = window.innerWidth < 900 ? 1 : 3;
+    const pages = Math.max(1, cards.length - perView + 1);
+    sliderIndex = Math.min(sliderIndex, pages - 1);
+
+    applySlider();
+
+    const prev = document.getElementById('sliderPrev');
+    const next = document.getElementById('sliderNext');
+    prev.onclick = () => { if (sliderIndex > 0) { sliderIndex--; applySlider(); } };
+    next.onclick = () => { if (sliderIndex < pages - 1) { sliderIndex++; applySlider(); } };
+  }
+  function applySlider() {
+    const grid = document.getElementById('testGrid');
+    const cards = grid.querySelectorAll('.test-card');
+    if (!cards.length) return;
+    const first = cards[0];
+    const style = getComputedStyle(grid);
+    const gap = parseFloat(style.columnGap || style.gap || 16);
+    const step = first.getBoundingClientRect().width + gap;
+    grid.style.transform = `translateX(${-sliderIndex * step}px)`;
+    const perView = window.innerWidth < 900 ? 1 : 3;
+    const pages = Math.max(1, cards.length - perView + 1);
+    const fill = document.getElementById('sliderFill');
+    if (fill) {
+      const segW = 100 / pages;
+      fill.style.left = (sliderIndex * segW) + '%';
+      fill.style.width = segW + '%';
+    }
+    document.getElementById('sliderPrev').disabled = sliderIndex === 0;
+    document.getElementById('sliderNext').disabled = sliderIndex >= pages - 1;
+  }
+  window.addEventListener('resize', () => { setupSlider(); });
+
+  function renderFaq() {
+    const g = document.getElementById('faqGrid');
+    g.innerHTML = FAQ.map((it,i) => `
+      <div class="faq-item ${i===0?'open':''}" data-i="${i}">
+        <div class="faq-row">
+          <span>${it.q[state.lang]}</span>
+          <span class="faq-chev">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </span>
+        </div>
+        <div class="faq-ans">${it.a[state.lang]}</div>
+      </div>
+    `).join('');
+    g.querySelectorAll('.faq-item').forEach(el => {
+      el.addEventListener('click', () => el.classList.toggle('open'));
+    });
+  }
+
+  function applyLang() {
+    document.querySelectorAll('[data-t]').forEach(el => {
+      const en = el.getAttribute('data-t');
+      const ru = el.getAttribute('data-t-ru');
+      const txt = state.lang === 'ru' && ru ? ru : en;
+      if (txt.includes('<')) el.innerHTML = txt; else el.textContent = txt;
+    });
+    document.documentElement.setAttribute('lang', state.lang);
+    renderTests();
+    renderFaq();
+  }
+
+  function applyTheme() {
+    document.documentElement.setAttribute('data-theme', state.theme === 'indigo' ? 'indigo' : '');
+    document.querySelectorAll('#tw-colors .tw-swatch').forEach(s => {
+      s.classList.toggle('on', s.dataset.theme === state.theme);
+    });
+  }
+
+  function applyCardStyle() {
+    document.querySelectorAll('#tw-cardstyle .tw-opt').forEach(b => {
+      b.classList.toggle('on', b.dataset.style === state.cardStyle);
+    });
+    document.querySelectorAll('.test-card').forEach(c => {
+      if (state.cardStyle === 'bold') {
+        c.style.borderColor = 'var(--ink)';
+        c.style.borderWidth = '1.5px';
+      } else {
+        c.style.borderColor = '';
+        c.style.borderWidth = '';
+      }
+    });
+  }
+
+  // ============ WIRE UP ============
+  // language toggle
+  document.getElementById('langToggle').querySelectorAll('button').forEach(b => {
+    b.addEventListener('click', () => {
+      document.querySelectorAll('#langToggle button').forEach(x => x.classList.remove('on'));
+      b.classList.add('on');
+      state.lang = b.dataset.lang;
+      applyLang();
+      applyCardStyle();
+    });
+  });
+
+  // tabs (optional)
+  const tabsEl = document.getElementById('testTabs');
+  if (tabsEl) {
+    tabsEl.querySelectorAll('button').forEach(b => {
+      b.addEventListener('click', () => {
+        document.querySelectorAll('#testTabs button').forEach(x => x.classList.remove('on'));
+        b.classList.add('on');
+        state.cat = b.dataset.cat;
+        renderTests();
+        applyCardStyle();
+      });
+    });
+  }
+
+  // side rail
+  document.querySelectorAll('.side-rail button').forEach(b => {
+    b.addEventListener('click', () => {
+      document.querySelectorAll('.side-rail button').forEach(x => x.classList.remove('on'));
+      b.classList.add('on');
+    });
+  });
+
+  // tweaks swatches
+  document.querySelectorAll('#tw-colors .tw-swatch').forEach(s => {
+    s.addEventListener('click', () => {
+      state.theme = s.dataset.theme;
+      applyTheme();
+    });
+  });
+  document.querySelectorAll('#tw-cardstyle .tw-opt').forEach(b => {
+    b.addEventListener('click', () => {
+      state.cardStyle = b.dataset.style;
+      applyCardStyle();
+    });
+  });
+
+  // boot
+  applyTheme();
+  applyLang();
+  applyCardStyle();
+</script>
+
+</body>
+</html>
